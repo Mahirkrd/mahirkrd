@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1f6feb" flood-opacity=".35"/></filter>
+<clipPath id="l0"><rect x="60" y="81" width="0" height="32"><animate attributeName="width" values="0;0;196;196;0" keyTimes="0;0.040;0.069;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l1"><rect x="60" y="111" width="0" height="32"><animate attributeName="width" values="0;0;196;196;0" keyTimes="0;0.110;0.139;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l2"><rect x="60" y="141" width="0" height="32"><animate attributeName="width" values="0;0;482;482;0" keyTimes="0;0.180;0.256;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l3"><rect x="60" y="171" width="0" height="32"><animate attributeName="width" values="0;0;350;350;0" keyTimes="0;0.250;0.304;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l4"><rect x="60" y="201" width="0" height="32"><animate attributeName="width" values="0;0;691;691;0" keyTimes="0;0.320;0.430;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l5"><rect x="60" y="231" width="0" height="32"><animate attributeName="width" values="0;0;625;625;0" keyTimes="0;0.390;0.489;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l6"><rect x="60" y="261" width="0" height="32"><animate attributeName="width" values="0;0;218;218;0" keyTimes="0;0.460;0.492;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l7"><rect x="60" y="291" width="0" height="32"><animate attributeName="width" values="0;0;42;42;0" keyTimes="0;0.530;0.542;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l8"><rect x="60" y="321" width="0" height="32"><animate attributeName="width" values="0;0;20;20;0" keyTimes="0;0.600;0.612;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="l9"><rect x="60" y="351" width="0" height="32"><animate attributeName="width" values="0;0;658;658;0" keyTimes="0;0.670;0.774;.94;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>.m{font:500 18px Consolas,"Courier New",monospace;white-space:pre}.ln{font:500 16px Consolas,"Courier New",monospace;fill:#3b4a63}.tt{font:600 14px "Segoe UI",Verdana,sans-serif;fill:#8b949e}</style>
+<rect x="10" y="10" width="980" height="400" rx="16" fill="#0d1117" stroke="url(#g)" stroke-width="2" filter="url(#sh)"/>
+<path d="M10 54V26a16 16 0 0 1 16-16h948a16 16 0 0 1 16 16v28z" fill="#161b22"/>
+<circle cx="40" cy="32" r="7" fill="#ff5f56"/><circle cx="64" cy="32" r="7" fill="#ffbd2e"/><circle cx="88" cy="32" r="7" fill="#27c93f"/>
+<text class="tt" x="500.0" y="37" text-anchor="middle">edmond.ts — Edmond Developer</text>
+<text class="ln" x="28" y="105">1</text>
+<text class="m" x="60" y="105" clip-path="url(#l0)" xml:space="preserve"><tspan fill="#ff7b72">const </tspan><tspan fill="#79c0ff">edmond</tspan><tspan fill="#c9d1d9"> = {</tspan></text>
+<text class="ln" x="28" y="135">2</text>
+<text class="m" x="60" y="135" clip-path="url(#l1)" xml:space="preserve"><tspan fill="#c9d1d9">  name: </tspan><tspan fill="#a5d6ff">&quot;Mahir&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text class="ln" x="28" y="165">3</text>
+<text class="m" x="60" y="165" clip-path="url(#l2)" xml:space="preserve"><tspan fill="#c9d1d9">  role: </tspan><tspan fill="#a5d6ff">&quot;Full-Stack Developer &amp; Designer&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text class="ln" x="28" y="195">4</text>
+<text class="m" x="60" y="195" clip-path="url(#l3)" xml:space="preserve"><tspan fill="#c9d1d9">  location: </tspan><tspan fill="#a5d6ff">&quot;Kurdistan, Iraq&quot;</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text class="ln" x="28" y="225">5</text>
+<text class="m" x="60" y="225" clip-path="url(#l4)" xml:space="preserve"><tspan fill="#c9d1d9">  builds: [</tspan><tspan fill="#a5d6ff">&quot;Mobile Apps&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;Web Apps&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;Systems&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;Graphics&quot;</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text class="ln" x="28" y="255">6</text>
+<text class="m" x="60" y="255" clip-path="url(#l5)" xml:space="preserve"><tspan fill="#c9d1d9">  stack: [</tspan><tspan fill="#a5d6ff">&quot;TypeScript&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;React&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;Next.js&quot;</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#a5d6ff">&quot;Node.js&quot;</tspan><tspan fill="#c9d1d9">],</tspan></text>
+<text class="ln" x="28" y="285">7</text>
+<text class="m" x="60" y="285" clip-path="url(#l6)" xml:space="preserve"><tspan fill="#c9d1d9">  available: </tspan><tspan fill="#ffa657">true</tspan><tspan fill="#c9d1d9">,</tspan></text>
+<text class="ln" x="28" y="315">8</text>
+<text class="m" x="60" y="315" clip-path="url(#l7)" xml:space="preserve"><tspan fill="#c9d1d9">};</tspan></text>
+<text class="ln" x="28" y="345">9</text>
+<text class="ln" x="28" y="375">10</text>
+<text class="m" x="60" y="375" clip-path="url(#l9)" xml:space="preserve"><tspan fill="#79c0ff">edmond</tspan><tspan fill="#c9d1d9">.</tspan><tspan fill="#d2a8ff">build</tspan><tspan fill="#c9d1d9">(</tspan><tspan fill="#a5d6ff">&quot;something amazing&quot;</tspan><tspan fill="#c9d1d9">);  </tspan><tspan fill="#8b949e">// let&#x27;s work together</tspan></text>
+<rect x="60" y="387" width="10" height="22" fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
