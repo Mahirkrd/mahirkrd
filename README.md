@@ -59,10 +59,6 @@
   <img src="https://streak-stats.demolab.com?user=Mahirkrd&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahirkrd&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph"/>
-</p>
-
 ---
 
 ### 📫 Contact me
