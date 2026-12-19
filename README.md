@@ -1,4 +1,27 @@
 <p align="center">
+  <img src="./assets/edmond-art.svg" width="90%" alt="EDMOND pixel art"/>
+</p>
+
+<p align="center">
+  <img src="./assets/green-graph.svg" width="100%" alt="Animated contribution graph art"/>
+  <br/><sub>🎨 Animated design concept (art), not real activity data</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+</p>
+
+<br/>
+
+<p align="center">
   <img src="./assets/header.svg" width="100%" alt="Edmond Developer"/>
 </p>
 
@@ -22,17 +45,6 @@
 
 <p align="center">
   <img src="./assets/services.svg" width="100%" alt="What I build"/>
-</p>
-
-<h2 align="center">🟩 Contribution Art</h2>
-
-<p align="center">
-  <img src="./assets/edmond-art.svg" width="90%" alt="EDMOND pixel art"/>
-</p>
-
-<p align="center">
-  <img src="./assets/green-graph.svg" width="100%" alt="Animated contribution graph art"/>
-  <br/><sub>🎨 Animated design concept (art), not real activity data</sub>
 </p>
 
 <h2 align="center">⚡ Tech Stack & Tools</h2>
@@ -85,18 +97,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mahirkrd&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/Mahirkrd/mahirkrd/output/github-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
-  </picture>
 </p>
 
 <h2 align="center">🤝 Let's Build Something Amazing</h2>
