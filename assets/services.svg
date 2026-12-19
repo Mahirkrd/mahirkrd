@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1b38"/><stop offset="1" stop-color="#0a0f1f"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+</defs>
+<style>
+.c{opacity:0;animation:up .8s ease-out forwards}
+.c2{animation-delay:.25s}.c3{animation-delay:.5s}.c4{animation-delay:.75s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.b{fill:none;stroke:url(#bd);stroke-width:2;stroke-dasharray:120 40;animation:dash 6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-640}}
+.ic{fill:none;stroke:#7ee0ff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.t{font:800 22px 'Segoe UI',Verdana,Arial,sans-serif;fill:#fff}
+.d{font:500 14px 'Segoe UI',Verdana,Arial,sans-serif;fill:#8b949e}
+.p{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.hd{font:800 15px Consolas,'Courier New',monospace;fill:#58a6ff;letter-spacing:5px}
+</style>
+<text class="hd" x="600" y="24" text-anchor="middle">// WHAT I BUILD</text>
+<g class="c c1"><g transform="translate(15,45)">
+<rect width="270" height="240" rx="18" fill="url(#card)"/><rect class="b" width="270" height="240" rx="18"/>
+<circle cx="135" cy="70" r="38" fill="#1f6feb" opacity=".15"/>
+<g class="p"><rect class="ic" x="118" y="44" width="34" height="54" rx="6"/><line class="ic" x1="130" y1="90" x2="140" y2="90"/></g>
+<text class="t" x="135" y="145" text-anchor="middle">Mobile Apps</text>
+<text class="d" x="135" y="175" text-anchor="middle">iOS &amp; Android apps</text>
+<text class="d" x="135" y="197" text-anchor="middle">fast, smooth, beautiful</text></g></g>
+<g class="c c2"><g transform="translate(320,45)">
+<rect width="270" height="240" rx="18" fill="url(#card)"/><rect class="b" width="270" height="240" rx="18" style="animation-delay:-1.5s"/>
+<circle cx="135" cy="70" r="38" fill="#a855f7" opacity=".15"/>
+<g class="p" style="animation-delay:.6s"><rect class="ic" x="108" y="48" width="54" height="42" rx="5"/><line class="ic" x1="108" y1="58" x2="162" y2="58"/><path class="ic" d="M124 68l-6 6 6 6M146 68l6 6-6 6"/></g>
+<text class="t" x="135" y="145" text-anchor="middle">Web Apps</text>
+<text class="d" x="135" y="175" text-anchor="middle">websites, PWAs &amp;</text>
+<text class="d" x="135" y="197" text-anchor="middle">dashboards</text></g></g>
+<g class="c c3"><g transform="translate(625,45)">
+<rect width="270" height="240" rx="18" fill="url(#card)"/><rect class="b" width="270" height="240" rx="18" style="animation-delay:-3s"/>
+<circle cx="135" cy="70" r="38" fill="#06b6d4" opacity=".15"/>
+<g class="p" style="animation-delay:1.2s"><rect class="ic" x="112" y="46" width="46" height="14" rx="3"/><rect class="ic" x="112" y="64" width="46" height="14" rx="3"/><rect class="ic" x="112" y="82" width="46" height="14" rx="3"/><circle cx="148" cy="53" r="2" fill="#3fb950"/><circle cx="148" cy="71" r="2" fill="#3fb950"/><circle cx="148" cy="89" r="2" fill="#3fb950"/></g>
+<text class="t" x="135" y="145" text-anchor="middle">Systems &amp; APIs</text>
+<text class="d" x="135" y="175" text-anchor="middle">backends, databases &amp;</text>
+<text class="d" x="135" y="197" text-anchor="middle">management systems</text></g></g>
+<g class="c c4"><g transform="translate(930,45)">
+<rect width="255" height="240" rx="18" fill="url(#card)"/><rect class="b" width="255" height="240" rx="18" style="animation-delay:-4.5s"/>
+<circle cx="128" cy="70" r="38" fill="#f472b6" opacity=".15"/>
+<g class="p" style="animation-delay:1.8s"><path class="ic" d="M128 44c-16 0-28 12-28 26s10 24 22 24c5 0 6-4 4-8s0-8 5-8h7c10 0 16-6 16-14 0-11-12-20-26-20z"/><circle cx="114" cy="64" r="3" fill="#f472b6"/><circle cx="126" cy="56" r="3" fill="#facc15"/><circle cx="140" cy="60" r="3" fill="#3fb950"/></g>
+<text class="t" x="128" y="145" text-anchor="middle">Graphic Design</text>
+<text class="d" x="128" y="175" text-anchor="middle">logos, branding &amp;</text>
+<text class="d" x="128" y="197" text-anchor="middle">UI/UX design</text></g></g>
+</svg>
