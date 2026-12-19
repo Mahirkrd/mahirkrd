@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="222" viewBox="0 0 810 222">
+<style>.on{opacity:0;animation:pop 8s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pop{0%{opacity:0;transform:scale(.2)}6%{opacity:1;transform:scale(1.3)}10%{transform:scale(1)}80%{opacity:1}92%,100%{opacity:0}}.a{fill:#006d32}.b{fill:#26a641}.c{fill:#39d353}.gl{animation:glow 8s ease-in-out infinite}@keyframes glow{0%,15%{opacity:0}40%,75%{opacity:.55}95%,100%{opacity:0}}.cap{font:600 12px Consolas,"Courier New",monospace;fill:#7d8590}.d0{animation-delay:0.00s}.d1{animation-delay:0.05s}.d2{animation-delay:0.10s}.d3{animation-delay:0.15s}.d4{animation-delay:0.20s}.d5{animation-delay:0.25s}.d6{animation-delay:0.30s}.d7{animation-delay:0.35s}.d8{animation-delay:0.40s}.d9{animation-delay:0.45s}.d10{animation-delay:0.50s}.d11{animation-delay:0.55s}.d12{animation-delay:0.60s}.d13{animation-delay:0.65s}.d14{animation-delay:0.70s}.d15{animation-delay:0.75s}.d16{animation-delay:0.80s}.d17{animation-delay:0.85s}.d18{animation-delay:0.90s}.d19{animation-delay:0.95s}.d20{animation-delay:1.00s}.d21{animation-delay:1.05s}.d22{animation-delay:1.10s}.d23{animation-delay:1.15s}.d24{animation-delay:1.20s}.d25{animation-delay:1.25s}.d26{animation-delay:1.30s}.d27{animation-delay:1.35s}.d28{animation-delay:1.40s}.d29{animation-delay:1.45s}.d30{animation-delay:1.50s}.d31{animation-delay:1.55s}.d32{animation-delay:1.60s}.d33{animation-delay:1.65s}.d34{animation-delay:1.70s}</style>
+<defs><pattern id="p" width="18" height="18" patternUnits="userSpaceOnUse" x="20" y="20"><rect width="14" height="14" rx="3" fill="#161b22"/></pattern><filter id="f" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<rect width="810" height="222" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="20" y="20" width="770" height="158" fill="url(#p)"/>
+<use href="#L" class="gl" filter="url(#f)"/>
+<g id="L">
+<rect class="on c d0" x="92" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d0" x="92" y="56" width="14" height="14" rx="3"/>
+<rect class="on c d0" x="92" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d0" x="92" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d0" x="92" y="110" width="14" height="14" rx="3"/>
+<rect class="on a d0" x="92" y="128" width="14" height="14" rx="3"/>
+<rect class="on b d0" x="92" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d1" x="110" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d1" x="110" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d1" x="110" y="146" width="14" height="14" rx="3"/>
+<rect class="on a d2" x="128" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d2" x="128" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d2" x="128" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d3" x="146" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d3" x="146" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d3" x="146" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d4" x="164" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d4" x="164" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d6" x="200" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d6" x="200" y="56" width="14" height="14" rx="3"/>
+<rect class="on c d6" x="200" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d6" x="200" y="92" width="14" height="14" rx="3"/>
+<rect class="on a d6" x="200" y="110" width="14" height="14" rx="3"/>
+<rect class="on b d6" x="200" y="128" width="14" height="14" rx="3"/>
+<rect class="on b d6" x="200" y="146" width="14" height="14" rx="3"/>
+<rect class="on a d7" x="218" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d7" x="218" y="146" width="14" height="14" rx="3"/>
+<rect class="on a d8" x="236" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d8" x="236" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d9" x="254" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d9" x="254" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d10" x="272" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d10" x="272" y="74" width="14" height="14" rx="3"/>
+<rect class="on a d10" x="272" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d10" x="272" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d10" x="272" y="128" width="14" height="14" rx="3"/>
+<rect class="on c d12" x="308" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d12" x="308" y="56" width="14" height="14" rx="3"/>
+<rect class="on a d12" x="308" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d12" x="308" y="92" width="14" height="14" rx="3"/>
+<rect class="on a d12" x="308" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d12" x="308" y="128" width="14" height="14" rx="3"/>
+<rect class="on a d12" x="308" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d13" x="326" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d14" x="344" y="74" width="14" height="14" rx="3"/>
+<rect class="on a d14" x="344" y="92" width="14" height="14" rx="3"/>
+<rect class="on a d15" x="362" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d16" x="380" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d16" x="380" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d16" x="380" y="74" width="14" height="14" rx="3"/>
+<rect class="on a d16" x="380" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d16" x="380" y="110" width="14" height="14" rx="3"/>
+<rect class="on a d16" x="380" y="128" width="14" height="14" rx="3"/>
+<rect class="on b d16" x="380" y="146" width="14" height="14" rx="3"/>
+<rect class="on a d18" x="416" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d18" x="416" y="74" width="14" height="14" rx="3"/>
+<rect class="on c d18" x="416" y="92" width="14" height="14" rx="3"/>
+<rect class="on a d18" x="416" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d18" x="416" y="128" width="14" height="14" rx="3"/>
+<rect class="on c d19" x="434" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d19" x="434" y="146" width="14" height="14" rx="3"/>
+<rect class="on a d20" x="452" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d20" x="452" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d21" x="470" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d21" x="470" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d22" x="488" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d22" x="488" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d22" x="488" y="92" width="14" height="14" rx="3"/>
+<rect class="on b d22" x="488" y="110" width="14" height="14" rx="3"/>
+<rect class="on a d22" x="488" y="128" width="14" height="14" rx="3"/>
+<rect class="on c d24" x="524" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d24" x="524" y="56" width="14" height="14" rx="3"/>
+<rect class="on c d24" x="524" y="74" width="14" height="14" rx="3"/>
+<rect class="on c d24" x="524" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d24" x="524" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d24" x="524" y="128" width="14" height="14" rx="3"/>
+<rect class="on a d24" x="524" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d25" x="542" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d26" x="560" y="74" width="14" height="14" rx="3"/>
+<rect class="on a d27" x="578" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d28" x="596" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d28" x="596" y="56" width="14" height="14" rx="3"/>
+<rect class="on c d28" x="596" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d28" x="596" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d28" x="596" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d28" x="596" y="128" width="14" height="14" rx="3"/>
+<rect class="on b d28" x="596" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d30" x="632" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d30" x="632" y="56" width="14" height="14" rx="3"/>
+<rect class="on a d30" x="632" y="74" width="14" height="14" rx="3"/>
+<rect class="on c d30" x="632" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d30" x="632" y="110" width="14" height="14" rx="3"/>
+<rect class="on c d30" x="632" y="128" width="14" height="14" rx="3"/>
+<rect class="on a d30" x="632" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d31" x="650" y="38" width="14" height="14" rx="3"/>
+<rect class="on a d31" x="650" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d32" x="668" y="38" width="14" height="14" rx="3"/>
+<rect class="on b d32" x="668" y="146" width="14" height="14" rx="3"/>
+<rect class="on b d33" x="686" y="38" width="14" height="14" rx="3"/>
+<rect class="on c d33" x="686" y="146" width="14" height="14" rx="3"/>
+<rect class="on c d34" x="704" y="56" width="14" height="14" rx="3"/>
+<rect class="on b d34" x="704" y="74" width="14" height="14" rx="3"/>
+<rect class="on b d34" x="704" y="92" width="14" height="14" rx="3"/>
+<rect class="on c d34" x="704" y="110" width="14" height="14" rx="3"/>
+<rect class="on a d34" x="704" y="128" width="14" height="14" rx="3"/>
+</g>
+<text class="cap" x="20" y="200">// pixel art · Edmond Developer</text>
+<text class="cap" x="660" y="200">Less</text>
+<rect x="698" y="190" width="10" height="10" rx="2" fill="#161b22"/>
+<rect x="712" y="190" width="10" height="10" rx="2" fill="#0e4429"/>
+<rect x="726" y="190" width="10" height="10" rx="2" fill="#006d32"/>
+<rect x="740" y="190" width="10" height="10" rx="2" fill="#26a641"/>
+<rect x="754" y="190" width="10" height="10" rx="2" fill="#39d353"/>
+<text class="cap" x="772" y="200">More</text>
+</svg>
